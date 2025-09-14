@@ -1,0 +1,24 @@
+<div class="container">
+  <h1>Hello from {{ name }}!</h1>
+  <button class="btn btn-success me-2" (click)="login()">Login</button>
+    <button class="btn btn-danger" (click)="logout()">Logout</button>
+
+  <!-- <nav>
+    <a routerLink="" routerLinkActive="active">About</a> 
+    &nbsp;&nbsp;|&nbsp;&nbsp;
+    <a routerLink="help" routerLinkActive="active">Help</a>
+    &nbsp;&nbsp;|&nbsp;&nbsp;
+    <a routerLink="contact" routerLinkActive="active">Contact</a>
+  </nav> -->
+  <nav class="mt-4">
+    <button (click)="goToAbout()" class="btn btn-secondary me-2">About</button>
+    <button (click)="goToHelp()" class="btn btn-secondary me-2">Help</button>
+    <button (click)="goToContact()" class="btn btn-secondary">Contact</button>
+
+  </nav>
+</div>
+<main class="container mt-4">
+  <div class="card col p-4" >
+    <router-outlet></router-outlet>
+  </div>
+</main>
